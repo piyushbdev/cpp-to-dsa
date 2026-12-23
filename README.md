@@ -32,7 +32,7 @@ I'm starting with the fundamentals, building a strong programming foundation, an
 cpp-to-dsa/
 │
 ├── Day-01(Basics)/
-├── Day-02/
+├── Day-02(Conditionals)/
 ├── Day-03/
 ├── Day-04/
 │
