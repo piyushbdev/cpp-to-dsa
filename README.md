@@ -21,8 +21,8 @@ I'm starting with the fundamentals, building a strong programming foundation, an
 |:---:|---|:---:|
 | Day 01 | Basics- Introduction to C++, Basic Structure, Variables & Data Types,Header Files, Input/Output, Operators, Reference Variables & Type Casting | ✅ |
 | Day 02 | Conditionals – If-Else, Switch Case | ✅ |
-| Day 03 | Loops and pattern printing | ✅ |
-| Day 04 | Coming Soon | ⏳ |
+| Day 03 and 04 | Loops and pattern printing | ✅ |
+| Day 05 | Coming Soon | ⏳ |
 
 *Progress will be updated regularly as I continue learning.*
 
@@ -33,11 +33,9 @@ cpp-to-dsa/
 │
 ├── Day-01(Basics)/
 ├── Day-02(Conditionals)/
-├── Day-03/
+├── Day-03(Loops)/
 ├── Day-04/
 │
-├── Practice/
-├── Notes/
 │
 └── README.md
 ```
